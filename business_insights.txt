@@ -1,0 +1,32 @@
+BUSINESS DATA ANALYSIS – PROJECT FINDINGS
+
+1. Total Sales Records: 10
+
+2. Total Products: 5
+
+3. Product Categories:
+   - Electronics: 6 sales
+   - Furniture: 4 sales
+
+4. Total Revenue: Rs. 2,78,000
+
+5. Analysis Performed:
+   - Category-wise sales analysis
+   - Region-wise revenue analysis
+   - Product-wise sales analysis
+   - Customer spending analysis
+   - Supplier and stock analysis using INNER JOIN
+
+6. SQL Concepts Used:
+   - SELECT
+   - WHERE
+   - ORDER BY
+   - GROUP BY
+   - HAVING
+   - SUM()
+   - AVG()
+   - COUNT()
+   - INNER JOIN
+
+CONCLUSION:
+SQL queries helped analyze business sales data and identify useful business insights.
